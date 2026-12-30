@@ -1,0 +1,14 @@
+{
+  "Baseline (always predict the majority class)": {
+    "accuracy": 0.5484,
+    "macro_f1": 0.3542
+  },
+  "Logistic Regression": {
+    "accuracy": 0.4839,
+    "macro_f1": 0.3929
+  },
+  "XGBoost": {
+    "accuracy": 0.5806,
+    "macro_f1": 0.5507
+  }
+}
